@@ -114,6 +114,10 @@ api.setDefaultWeather(GWorldAPI.WeatherType.SUN); //Setze das normale Wetter fü
 api.setDefaultTime(defaultTime /*long*/); //Setze die normale Zeit auf einer Welt
 api.setDifficulty(GWorldAPI.Difficulty.EASY); //Setze den Schwierigkeitsgrad auf einer Welt
 ```
+Wichtig aber ist, die gesetzten Werte zu speichern. Nutze dafür 
+```java
+api.save();
+```
 
 ##### Simple Getter
 
